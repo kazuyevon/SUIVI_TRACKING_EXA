@@ -1,0 +1,19 @@
+# Environnement virtuel
+venv/
+.venv/
+env/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE et OS
+.vscode/
+.idea/
+.DS_Store
+
+# Fichiers de données temporaires
+*.log
+config.data
+config_mailbox.data
